@@ -1,0 +1,93 @@
+body {
+  margin: auto
+}
+
+header {
+  background-image: linear-gradient(to right, blue, yellow);
+  display: flex;
+  justify-content: space-around;
+  align-content: center;
+  flex-wrap: wrap;
+  text-align: center;
+  color: white;
+  padding: 50px 0px;
+}
+
+header h1 {
+  width: 100%;
+}
+
+header p {
+  width: 100%;
+}
+
+button {
+  background-color: yellow;
+  height: 50px;
+  width: 100px;
+  border-radius: 10px;
+}
+
+nav a {
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+
+}
+
+img {
+  width: 500px;
+  border-radius: 10px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: -200px;
+  margin-right: 50px;
+}
+
+div {
+  font-size: 20px;
+  padding: 100px;
+  letter-spacing: 2px;
+}
+
+div h3 {
+  padding: 50px;
+  margin: auto;
+
+}
+main {
+  background-color: whitesmoke;
+   height: 500px;
+  font-size: 25px;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-wrap: wrap ;
+
+  
+}
+main h4{
+  width: 100%;
+  padding-left:  80px; 
+  
+}
+section {
+  width: 350px;
+  height: 250px;
+ border-radius: 15px;
+ color: rgba(0, 0, 0, 0.792);
+  text-align: center;
+  margin: auto;
+  box-shadow: 0px 5px 10px;
+
+}
+b{
+  font-size: 50px;
+}
+
+section:hover {
+  transform: scale(1.1);
+}
